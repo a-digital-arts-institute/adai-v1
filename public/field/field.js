@@ -1071,6 +1071,8 @@
       .ph-p:last-child { margin-bottom: 0; }
       .ph-p em { color: var(--text, #E8E6E1); font-style: italic; }
       .ph-p strong { color: var(--text, #E8E6E1); font-weight: 700; }
+      .ph-p a { color: #7e9fdc; text-decoration: underline; text-underline-offset: 3px; }
+      .ph-p a:hover { color: #a8c0ea; }
       .ph-sec { margin: 0 0 22px; }
       .ph-sec:last-child { margin-bottom: 0; }
       .ph-sec-label { color: #6a6a6c; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 9px; }
@@ -1082,6 +1084,7 @@
       .ph-principles li { color: #c8c6c1; font-size: 13px; line-height: 1.6; margin: 0 0 6px; display: flex; gap: 11px; }
       .ph-principles li:last-child { margin-bottom: 0; }
       .ph-num { color: #6a6a6c; flex: none; }
+      .ph-principles strong { color: var(--text, #E8E6E1); font-weight: 700; }
       /* Pinned between the scrolling body and the footer: the CTAs stay on
          screen however far down the copy you are. Horizontal padding matches
          .ph-body so the buttons line up with the text above them. */
@@ -1115,43 +1118,38 @@
       <div class="ph-shell" role="dialog" aria-labelledby="ph-title">
         <header class="ph-head">
           <div class="ph-eyebrow">[philosophy]</div>
-          <h2 class="ph-title" id="ph-title">A Digital Arts Institute</h2>
+          <h2 class="ph-title" id="ph-title">A commons for digital art, made together</h2>
         </header>
         <div class="ph-body">
           <section class="ph-sec">
-            <div class="ph-sec-label">What</div>
-            <p class="ph-p">A(DAI) is the founding steward of the Digital Arts Commons, shared cultural infrastructure shaped by the people who make, exhibit, study, and care for digital art.</p>
-            <p class="ph-p">Its first layer is a public knowledge graph connecting works, people, exhibitions, tools, and histories. Contributors bring these relationships into the record, along with the sources and perspectives that give them meaning. The commons depends on their continuing participation: adding context, questioning claims, and caring for what is held together.</p>
+            <p class="ph-p">A Digital Arts Institute begins in the relations people make around digital art.</p>
+            <p class="ph-p">A(DAI) is a cultural organisation building a shared protocol and a commons. Practitioners bring their work and its context into a public record, connecting artworks, people, exhibitions and histories. Each account keeps its author and basis visible.</p>
+            <p class="ph-p">The protocol lets people work with the same record in different ways: following connections, offering another reading or building an interface of their own.</p>
           </section>
           <section class="ph-sec">
             <div class="ph-sec-label">Why</div>
-            <p class="ph-p">Digital art’s history is distributed across studios, archives, websites, and conversations. These places preserve different kinds of knowledge. Connecting their records can help us understand a practice more fully, provided those connections retain where they came from and who contributed them.</p>
-            <p class="ph-p">The commons asks: <strong>who says this, on what basis, and how can someone respond?</strong></p>
-            <p class="ph-p">An artist’s account and a curator’s interpretation may differ. Both can remain identifiable without requiring agreement. We call this <em>interpretive provenance</em>: keeping claims about meaning connected to their sources, contributors, and history.</p>
+            <p class="ph-p">An artist recalls what shaped a work; a curator offers another reading. An archive holds correspondence, a gallery records an exhibition, a collaborator remembers how it came together.</p>
+            <p class="ph-p">Keeping these accounts connected to who offered them, and on what basis, is what we mean by <strong>provenance of meaning</strong>. They can meet while retaining their differences.</p>
+            <p class="ph-p">As machines increasingly read and retell culture, it matters who said something, what they based it on, and how someone else might respond.</p>
+            <p class="ph-p">We’re exploring how practitioners can shape the field’s memory together and make something new from what they share.</p>
           </section>
           <section class="ph-sec">
-            <div class="ph-sec-label">Take part</div>
-            <p class="ph-p">Contributing gives your own account a place in the commons. It makes your work discoverable through its relationships and brings context into the record that others may not know.</p>
-            <p class="ph-p">Start with your portfolio URL. A(DAI)’s tools propose the relationships documented there. You check, edit, or remove additions before confirming. Your submission follows the review process before joining the public graph, with sources and attribution visible.</p>
-            <p class="ph-p">Machines assist with this work. Their suggested similarities remain distinct from documented relationships and people’s accounts.</p>
-          </section>
-          <section class="ph-sec">
-            <div class="ph-sec-label">Our principles</div>
+            <div class="ph-sec-label">What guides us</div>
             <ol class="ph-principles">
-              <li><span class="ph-num">01</span> Plurality as constraint</li>
-              <li><span class="ph-num">02</span> Artists as sovereign</li>
-              <li><span class="ph-num">03</span> Tensions preserved, not resolved</li>
-              <li><span class="ph-num">04</span> Provenance as ethics</li>
-              <li><span class="ph-num">05</span> Intention over attention</li>
-              <li><span class="ph-num">06</span> Commons without enclosure</li>
-              <li><span class="ph-num">07</span> Art exceeds the map</li>
+              <li><span class="ph-num">01</span> <span><strong>Plurality as a practice.</strong> Different accounts remain identifiable and open to question.</span></li>
+              <li><span class="ph-num">02</span> <span><strong>Practitioners speak for themselves.</strong> People should have a voice in how their work is represented.</span></li>
+              <li><span class="ph-num">03</span> <span><strong>Hold differences, allow revision.</strong> Interpretations can differ; mistakes need correction.</span></li>
+              <li><span class="ph-num">04</span> <span><strong>Provenance as care.</strong> Keep the sources and circumstances of an account close to it.</span></li>
+              <li><span class="ph-num">05</span> <span><strong>Intention over attention.</strong> Support inquiry rather than treating popularity as importance.</span></li>
+              <li><span class="ph-num">06</span> <span><strong>A commons people can carry forward.</strong> Build towards shared stewardship and practical reuse.</span></li>
+              <li><span class="ph-num">07</span> <span><strong>Art exceeds the map.</strong> No record can hold a work’s full meaning. Some knowledge also belongs outside it.</span></li>
             </ol>
           </section>
           <section class="ph-sec">
-            <div class="ph-sec-label">What comes next</div>
-            <p class="ph-p">We’re developing relational profiles through which people can explore the context around their practice and follow how it changes. This is also an experiment in what a social network might become when participation centres on shared knowledge, interests, and exchange rather than the accumulation of attention.</p>
-            <p class="ph-p">A(DAI)’s role is to steward the conditions for that participation. The longer-term aim is to share this responsibility and enable knowledge to travel with its attribution and history intact. Rights in artworks remain with their rights holders.</p>
-            <p class="ph-p">The commons is at an early stage. Those who contribute now will help shape both its knowledge and the practices through which it is maintained.</p>
+            <div class="ph-sec-label">Take part</div>
+            <p class="ph-p">The commons is always partial. A missing artist, work or connection is an invitation to contribute.</p>
+            <p class="ph-p">The founding team currently stewards the closed beta. The longer ambition is for communities to care for commons of their own, connected through a shared protocol.</p>
+            <p class="ph-p"><a href="#sense" data-ph-close>Explore the field</a>. To contribute during the closed beta, <a href="/contribute">ask for an invitation</a>.</p>
           </section>
         </div>
         <div class="ph-cta">
@@ -1192,6 +1190,7 @@
   document.addEventListener('click', (e) => {
     const el = document.getElementById('philosophy');
     if (!el || !el.classList.contains('is-open')) return;
+    if (e.target.closest?.('[data-ph-close]')) { e.preventDefault(); closePhilosophy(); return; }
     if (!e.target.closest?.('.ph-shell')) closePhilosophy();
   });
 
