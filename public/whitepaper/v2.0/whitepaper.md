@@ -20,7 +20,7 @@ A(DAI) has three parts:
 - The **protocol** is the set of shared rules for contributing, attributing and revising relations.
 - The **commons** is the record people make through those rules, and the continuing work of caring for it.
 
-We are using the protocol to build a commons. The founding team operates it today, as a closed beta, while we build a trusted network of contributors. Once governance is in place, contribution will be open. The ambition, over ten years and beyond, is for many communities to sustain commons of their own, connected through a protocol that keeps accounts and their sources readable from one to the next.
+We are using the protocol to build a commons. The founding team operates it today, as a closed beta, while we build a trusted network of contributors. The ambition, over ten years and beyond, is for many communities to sustain commons of their own, connected through a protocol that keeps accounts and their sources readable from one to the next.
 
 ## A working example: Nguyen Wahed Gallery
 
@@ -66,13 +66,15 @@ Platforms change and funding comes and goes. The relationships around art carry 
 
 Machines now read and retell culture. A plausible summary can blur testimony, interpretation and inference into one voice. It matters who said something, what they based it on, and how someone else might answer. The record has to keep those differences open to inspection, for human readers and for the systems that draw on it.
 
-The invitation is not to perform free data labour for a platform. It is to claim standing in the field's shared record: to state what matters, what is missing, what is wrong, what remains uncertain, and which relations deserve to be remembered. How that work is supported is still an open question.
+Contribution takes time and judgement. We want that work to give practitioners a useful record and a meaningful way to affect how their practice is represented. How contribution, review and maintenance are supported remains an open question.
 
 ## 2 · The attributed relation
 
 The protocol's basic unit is the **attributed relation**: a connection between works, people, practices, exhibitions, concepts or histories, with an accountable person, organisation or cited source behind it.
 
 Each relation says who makes the claim, on what basis, and when. Any relation can receive a reply, and the reply becomes part of the memory. Revisions preserve the history. Different accounts can coexist.
+
+Public accounts identify their contributor and basis where permission allows. Where a name or supporting material remains private, the record should make that limit clear while responsibility remains with the contributor and reviewing stewards.
 
 A relation is a claim, and claims differ in kind. Saying that a work appeared in an exhibition is different from saying that one artist influenced another. A catalogue can support the first. The second needs the artist's own account or a source that speaks to it. Similarity alone does not establish influence.
 
@@ -92,7 +94,7 @@ Attribution makes an account answerable. Whether it is true is still for readers
 
 People often ask whether A(DAI) is Wikipedia for digital art. Wikipedia summarises published sources in a single article written in one voice, and it does not accept first-hand testimony. A(DAI) starts from testimony: an artist's own account is a valid contribution, and it stays attributed to them beside other accounts.
 
-The closer relative is Wikidata, which also stores knowledge as linked statements with references. Wikidata records facts about things. A(DAI) records who says how things relate, and gives the people described a way to reply. An entry can carry a Wikidata identifier to point to the same person or work, and the facts stay there.
+The closer relative is Wikidata. It connects entities through sourced statements and can represent conflicting accounts. A(DAI)'s emphasis is on practitioners contributing their own accounts, and on giving the people represented direct ways to add context, contest a relation or offer another reading. An entry can carry a Wikidata identifier to point to the same person or work, and the facts stay there.
 
 It is not a social platform for attention either. There are no followers, likes or popularity rankings, and engagement is never used as a measure of cultural importance.
 
@@ -145,7 +147,7 @@ The value is not volume. It is context, attribution, correction rights, and a vi
 
 ## 6 · Taking part in the closed beta
 
-The public record can be explored at [digitalartsinstitute.io](https://digitalartsinstitute.io/). A(DAI) is in closed beta. Anyone can ask to take part, and the founding team accepts contributors one by one. The aim at this stage is a trusted network: people who know the material, stand behind what they add, and help shape the rules. Once governance is in place, contribution will be open.
+The public record can be explored at [digitalartsinstitute.io](https://digitalartsinstitute.io/). A(DAI) is in closed beta. Anyone can ask to take part, and the founding team accepts contributors one by one. The aim at this stage is a trusted network: people who know the material, stand behind what they add, and help shape the rules. We intend to widen contribution beyond invitation as review responsibilities, contributor rights and dispute procedures are tested and published.
 
 To use website intake or the contribution skill, enter your email on the [contribution page](https://digitalartsinstitute.io/contribute) to ask for access. Once the founding team accepts the request, you receive a sign-in link. A simpler form for writing a single signal by hand needs no account, and each signal is published only after a curator accepts it.
 
@@ -191,16 +193,16 @@ Stewards review submissions, and can revoke a contribution, retire a record from
 
 ## 7 · What works today
 
-The table shows what was working when checked on 30 December 2026.
+The table shows what was working when checked on 30 December 2026. The public pages, the export and change feed, and the claim, reply and notification routes were observed responding on the live site. How they behave, including review by trust tier, receipts and consent options, was read in the public code. Nothing was exercised end to end as a signed-in contributor, and email delivery was not observed.
 
 | Area | Working now | Not yet |
 |---|---|---|
 | Public record | Profiles, the field view, and a public API. Each relation shows its contributor. | A clear way for readers to see uncertainty and disagreement at a glance. |
-| Contribution | Closed beta: anyone can ask, and the founding team accepts contributors. Website intake and the contribution skill once accepted, and a signal form with no account. Reviewable drafts, receipts, and curator review by trust tier. | Open contribution, which follows once governance is in place. Published rules for how trusted status is earned or lost. |
+| Contribution | Closed beta: anyone can ask, and the founding team accepts contributors. Website intake and the contribution skill once accepted, and a signal form with no account. Reviewable drafts, receipts, and curator review by trust tier. | Contribution beyond invitation. Published rules for how trusted status is earned or lost. |
 | Profiles | Claiming, handles, badges, a personal log, and email notifications. | Verification rules for estates and shared practices. |
 | Reply | Context, contest, objection, readings, and invitations to the other end of a relation. | Appeals. These routes have had little use so far, and no relation is currently contested. |
 | Correction and withdrawal | Contributors can replace their own relations. Stewards can revoke, retire and replace records with their history kept. | A route for contributors to request withdrawal and follow the response. |
-| Export | Any record can be exported. A public change feed lets anyone pull the public record into their own database and keep it current. Later consent changes travel with it, and private material stays out. | A one-file download of the whole record, which is built but not yet switched on. Embedding vectors in the public copy. Exchange in both directions between independent commons. |
+| Export | Any record can be exported. A public change feed lets anyone pull the public record into their own database and keep it current. The feed includes later consent changes, so a connected copy can update its records, and it has to keep pulling and applying them. Private material stays out. | A one-file download of the whole record, which is built but not yet switched on. Embedding vectors in the public copy. Exchange in both directions between independent commons. |
 | Governance | The founding team operates the service and reviews contributions. | Defined review roles, routes of appeal, and shared decision-making. |
 
 ## 8 · Many ways in
@@ -216,7 +218,7 @@ At GLITCH 6, Dimi forked the repository to build his own interpretation of the i
 <figcaption>Figure 5: Pixel Symphony’s A(DAI) interface, which regenerates to show a new snapshot of the commons.</figcaption>
 </figure>
 
-No single interface is the official one. Artists and stewards should be able to build other views from the same record while its accounts, sources and responsibilities stay readable. A new interface on the shared record works today. Separate commons that exchange records with one another are still ahead.
+The protocol does not require a single interface. Artists and stewards should be able to build other views from the same record while its accounts, sources and responsibilities stay readable. A new interface on the shared record works today. Separate commons that exchange records with one another are still ahead.
 
 ## 9 · The first year
 
@@ -242,16 +244,16 @@ Procedures and relationships both matter. Procedures should work for someone who
 
 A shared record also has to allow real disagreement. Correcting a factual mistake and offering a different interpretation are different acts. Contributors need to know who reviews them, how a decision can be questioned, and what happens when the operator itself is party to a dispute.
 
-The founding team is convening a first group of stewards to work through these questions with contributors, starting in early 2027. Open contribution depends on this work: review roles, dispute handling and contributor rights need to be in place first.
+The founding team is convening a first group of stewards to work through these questions with contributors, starting in early 2027. Widening contribution beyond invitation depends on this work.
 
 ### Seven founding principles
 
-1. **Plurality as constraint.** Accountability is singular; interpretation remains plural. Different readings coexist, and the categories used to describe them stay open to question.
-2. **Artists as sovereign.** Practitioners retain authority over their own account and should have clear rights to notice, reply, correction, contestation, and withdrawal of their contributions. Claiming a profile makes their voice identifiable. It does not give them control over other people's attributed accounts.
-3. **Tensions preserved, not resolved.** Contested claims remain visible as contested, and a replaced claim keeps its history.
-4. **Provenance as ethics.** Every claim should answer: who says, based on what, reviewed how, contestable where.
+1. **Plurality as a practice.** Different readings coexist, and the categories used to describe them stay open to question. An account can involve a contributor, an institution, a source and a reviewer, each with a different responsibility.
+2. **Practitioners speak for themselves.** Practitioners retain authority over their own account and should have clear rights to notice, reply, correction, contestation, and withdrawal of their contributions. Claiming a profile makes their voice identifiable. It does not give them control over other people's attributed accounts.
+3. **Hold differences, allow revision.** Contested claims remain visible as contested, and a replaced claim keeps its history.
+4. **Provenance as care.** Every claim should answer: who says, based on what, reviewed how, contestable where.
 5. **Intention over attention.** Activity helps people follow changes and respond. It is not used to rank cultural importance.
-6. **Commons without enclosure.** The knowledge layer is openly licensed, exportable and forkable. No steward can privatise the map.
+6. **A commons people can carry forward.** The knowledge layer is openly licensed, exportable and forkable. No steward can privatise the map.
 7. **Art exceeds the map.** A(DAI) records claims around work, never the work's full meaning. Some knowledge should remain private, local, temporary or unrecorded.
 
 ### Commitments
@@ -318,7 +320,7 @@ If you make digital art, curate it, exhibit it, collect it, preserve it or study
 
 The map is a seed, not an enclosure. Your work stays yours. Add to it, diverge from it, and argue with it.
 
-Explore [digitalartsinstitute.io](https://digitalartsinstitute.io/). A(DAI) is in closed beta while we build a trusted network. Anyone can ask to take part on the [contribution page](https://digitalartsinstitute.io/contribute). Once governance is in place, contribution will be open. **Add your thread.**
+Explore [digitalartsinstitute.io](https://digitalartsinstitute.io/). A(DAI) is in closed beta while we build a trusted network. Anyone can ask to take part on the [contribution page](https://digitalartsinstitute.io/contribute). **Add your thread.**
 
 A digital arts institute, not the one. The first year of a ten-year journey.
 
@@ -377,6 +379,6 @@ Can a reader follow a public relation back to its contribution, evidence and rev
 | Partner contributions | The contribution API provides a submission route. | How can updates preserve external identifiers without silently overwriting existing claims? |
 | Machine involvement | Intake agents prepare drafts and cannot publish. Derived similarity links and concept labels are marked and kept in a separate layer. Each vector records its model. | Which model and method details should readers see, and how do they travel in an export? |
 | Dates and history | Relations record event time and keep earlier states. | How should uncertain dates, ranges and conflicting chronologies be expressed? |
-| Export and forkability | Records can be exported individually. A public change feed lets anyone pull the public record and keep it current, including later consent changes. | What must a complete export include about evidence, reviews, corrections, withdrawals and rights? How do independent commons exchange records in both directions? |
+| Export and forkability | Records can be exported individually. A public change feed lets anyone pull the public record and keep it current. The feed includes later consent changes, which a copy receives when it pulls again. | What must a complete export include about evidence, reviews, corrections, withdrawals and rights? How do independent commons exchange records in both directions? |
 | Reading the graph | Profiles and the field view expose records and relations. | How can readers inspect attribution and uncertainty without being overwhelmed? |
 | Learning from beta | Contribution, claiming and reply provide journeys to test. | Are they useful, can people finish them, and how much work does review take? |
