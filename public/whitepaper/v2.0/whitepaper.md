@@ -22,25 +22,43 @@ A(DAI) has three parts:
 
 We are using the protocol to build a commons. The founding team operates it today, as a closed beta, while we build a trusted network of contributors. The ambition, over ten years and beyond, is for many communities to sustain commons of their own, connected through a protocol that keeps accounts and their sources readable from one to the next.
 
-## A working example: Nguyen Wahed Gallery
+## A working example: from contribution to exchange
 
-Nguyen Wahed Gallery put its programme on the record under its own name: thirty-nine exhibitions and fairs, and the eight artists it represents. Every one of those relations names the gallery as its contributor. The programme becomes citable context that others can review, correct or contest.
+Nguyen Wahed was among A(DAI)’s first contributors, bringing its programme into the commons. Other contributions show how that shared record can become a place for exchange.
+
+The gallery’s contribution connects its exhibitions and fairs with the artists involved, with Nguyen Wahed identified as the contributor. Readers can explore those connections and return to their sources.
 
 <figure id="figure-1">
-<img src="fig-1.webp" width="1600" height="799" alt="Nguyen Wahed Gallery in the field view, with the exhibitions and fairs it presented and the artists it represents." loading="lazy">
-<figcaption>Figure 1: Nguyen Wahed Gallery in the field view, with the exhibitions and fairs it presented and the artists it represents.</figcaption>
+<img src="fig-1.webp" width="2400" height="1373" alt="Nguyen Wahed Gallery in the field view, linked to its exhibitions, fairs and represented artists. The selected relation, Paris Photo 2024 presented by the gallery, reads: claimed by 2 sources, Nguyen Wahed and aurèce vettier." loading="lazy">
+<figcaption>Figure 1: Nguyen Wahed’s programme in the commons. The gallery contributed records of its exhibitions, fairs and represented artists. The selected relation, <em>Paris Photo 2024</em>, is claimed by two sources: Nguyen Wahed and aurèce vettier. <a href="https://digitalartsinstitute.io/field/institution/nguyen-wahed-gallery">Public record</a>, captured 31 December 2026.</figcaption>
 </figure>
 
-The gallery's records sit beside a museum record that entered separately, imported from the museum's own collection data: Anna Ridler's *Selected photographs from ‘Myriad (Tulips)’*, held by the Victoria and Albert Museum and linked to its collection entry. Neither record absorbs the other. They meet through the artist, and each relation keeps its own source.
+Chiara Canali contributed *Synthetic Histories*, an exhibition she curated, and recorded Auriea Harvey’s participation. From his own archive, aurèce vettier contributed *Liminal Territories*, a group exhibition in which he and Harvey both took part.
 
-aurèce vettier has also linked a fair, Paris Photo 2024, to the gallery under his own name. Two contributors now describe the same programme, and a reader can tell their accounts apart.
+Both contributions name Auriea Harvey, so the two exhibition histories now meet on her page. On her claimed page, she responded to each participation relation with the note “I confirm this.”
 
 <figure id="figure-2">
-<img src="fig-2.webp" width="1600" height="799" alt="Anna Ridler in the field view. The gallery's relations meet the V&A's collection record, and machine-suggested resemblances are listed separately on the right." loading="lazy">
-<figcaption>Figure 2: Anna Ridler in the field view. The gallery's relations meet the V&A's collection record, and machine-suggested resemblances are listed separately on the right.</figcaption>
+<img src="fig-2a.webp" width="2400" height="1365" alt="Panel A: Synthetic Histories in the field view, linked to Chiara Canali, Auriea Harvey, the venues, other artists and works. A selected relation reads: attested by Chiara Canali, 17 November 2026." loading="lazy">
+<img src="fig-2b.webp" width="2400" height="1358" alt="Panel B: Liminal Territories in the field view, linked to aurèce vettier, Auriea Harvey and the other participants. The selected relation to Auriea Harvey reads: participated in, attested by aurèce vettier, 29 October 2026." loading="lazy">
+<figcaption>Figure 2: Exhibition accounts contributed from different positions. <strong>A:</strong> Chiara Canali recorded Auriea Harvey’s participation in <a href="https://digitalartsinstitute.io/field/project/synthetic-histories"><em>Synthetic Histories</em></a>, which she curated. <strong>B:</strong> aurèce vettier’s archive contribution recorded <a href="https://digitalartsinstitute.io/field/project/liminal-territories"><em>Liminal Territories</em></a>, in which both artists participated. In each panel the selected relation shows its contributor. The accounts meet through Harvey’s practice while retaining their separate attribution. Captured 31 December 2026.</figcaption>
 </figure>
 
-The person who adds a museum record stands behind their use of that source. They speak neither for the museum nor for the artist. The value is that information someone would otherwise consult in separate places can be explored together, with the basis of each connection still visible.
+A reader can distinguish the original contribution from the artist’s response. Canali speaks from her involvement as curator; aurèce vettier brings a record from his archive; Harvey answers the accounts concerning her. Each contribution remains attributable.
+
+<figure id="figure-3">
+<img src="fig-relations.webp" width="1380" height="446" alt="Diagram. Chiara Canali, curator and contributor, contributed the relation: Auriea Harvey participated in Synthetic Histories. aurèce vettier, artist and contributor, contributed the relation: Auriea Harvey participated in Liminal Territories. Auriea Harvey’s reply, I confirm this, responds to each relation separately." loading="lazy">
+<figcaption>Figure 3: Two contributions and two replies. Each exhibition-participation relation retains its contributor. Harvey’s response attaches to the specific relation it addresses. This diagram simplifies the record to show attribution and response.</figcaption>
+</figure>
+
+<figure id="figure-4">
+<img src="fig-replies-a.webp" width="2400" height="1157" alt="Panel A: the top of Auriea Harvey’s page, with her name, the line claimed by @auriea-harvey, and an image of her work The Mystery." loading="lazy">
+<img src="fig-replies-b.webp" width="2400" height="430" alt="Panel B: the start of her shows list. Liminal Territories and Synthetic Histories are each followed by the note: I confirm this, @auriea-harvey. The next two entries have no note." loading="lazy">
+<figcaption>Figure 4: Harvey responds to the two participation relations. <strong>A:</strong> <a href="https://digitalartsinstitute.io/practitioner/auriea-harvey">her page</a>, claimed by @auriea-harvey. <strong>B:</strong> the start of her shows list, where her attributed notes appear beside the relations contributed by Canali and aurèce vettier. Her page dates the replies 2 November 2026 for <em>Liminal Territories</em> and 18 November 2026 for <em>Synthetic Histories</em>. Captured 31 December 2026.</figcaption>
+</figure>
+
+Here, the accounts agree. The example shows how a relation can receive an answer from the person it concerns. Harvey’s replies address her participation in these exhibitions; they do not imply approval of every other statement in either exhibition record.
+
+The commons holds both the connection and the exchange around it. Someone encountering the record later can follow what was contributed, by whom, and how the artist responded.
 
 ## 1 · The problem
 
@@ -114,9 +132,9 @@ Absence is also information. Where the record is thin, it should say why: under-
 
 What never enters is an unattended feed: bulk-scraped data, silent external rewrites, or machine output presented as a person's claim.
 
-<figure id="figure-3">
+<figure id="figure-5">
 <img src="fig-4.webp" width="1600" height="746" alt="How knowledge enters. Material becomes a proposed contribution, receives contributor approval, and follows the applicable publication or curator-review route. Attribution and sources remain attached to the resulting record." loading="lazy">
-<figcaption>Figure 3: How knowledge enters. Material becomes a proposed contribution, receives contributor approval, and follows the applicable review route. Attribution and sources stay attached to the resulting record.</figcaption>
+<figcaption>Figure 5: How knowledge enters. Material becomes a proposed contribution, receives contributor approval, and follows the applicable review route. Attribution and sources stay attached to the resulting record.</figcaption>
 </figure>
 
 ## 4 · Machines and human judgement
@@ -162,9 +180,9 @@ Confirmation and publication are separate steps. New contributors' submissions g
 
 In the contribution skill and the signal form, a contributor can also ask not to be named publicly, or publish a relation without the words that support it. The stewards still hold the name given with the contribution.
 
-<figure id="figure-4">
+<figure id="figure-6">
 <img src="fig-5b.webp" width="1526" height="1180" alt="Website intake: the contributor gives a URL, reviews the proposed additions, and confirms what to submit." loading="lazy">
-<figcaption>Figure 4: Website intake. The contributor gives a URL, reviews the proposed additions, and confirms what to submit.</figcaption>
+<figcaption>Figure 6: Website intake. The contributor gives a URL, reviews the proposed additions, and confirms what to submit.</figcaption>
 </figure>
 
 ### Claiming your page
@@ -200,7 +218,7 @@ The table shows what was working when checked on 30 December 2026. The public pa
 | Public record | Profiles, the field view, and a public API. Each relation shows its contributor. | A clear way for readers to see uncertainty and disagreement at a glance. |
 | Contribution | Closed beta: anyone can ask, and the founding team accepts contributors. Website intake and the contribution skill once accepted, and a signal form with no account. Reviewable drafts, receipts, and curator review by trust tier. | Contribution beyond invitation. Published rules for how trusted status is earned or lost. |
 | Profiles | Claiming, handles, badges, a personal log, and email notifications. | Verification rules for estates and shared practices. |
-| Reply | Context, contest, objection, readings, and invitations to the other end of a relation. | Appeals. These routes have had little use so far, and no relation is currently contested. |
+| Reply | Context, contest, objection, readings, and invitations to the other end of a relation. Context notes are in use, as the working example shows. | Appeals. No relation has been contested yet. |
 | Correction and withdrawal | Contributors can replace their own relations. Stewards can revoke, retire and replace records with their history kept. | A route for contributors to request withdrawal and follow the response. |
 | Export | Any record can be exported. A public change feed lets anyone pull the public record into their own database and keep it current. The feed includes later consent changes, so a connected copy can update its records, and it has to keep pulling and applying them. Private material stays out. | A one-file download of the whole record, which is built but not yet switched on. Embedding vectors in the public copy. Exchange in both directions between independent commons. |
 | Governance | The founding team operates the service and reviews contributions. | Defined review roles, routes of appeal, and shared decision-making. |
@@ -213,9 +231,9 @@ Pixel Symphony made A(DAI)'s interface as an artwork: a rule-based visual system
 
 At GLITCH 6, Dimi forked the repository to build his own interpretation of the interface. Another person made a different way into the same record.
 
-<figure id="figure-5">
+<figure id="figure-7">
 <img src="fig-7.webp" width="1600" height="918" alt="Pixel Symphony’s A(DAI) interface, which regenerates to show a new snapshot of the commons." loading="lazy">
-<figcaption>Figure 5: Pixel Symphony’s A(DAI) interface, which regenerates to show a new snapshot of the commons.</figcaption>
+<figcaption>Figure 7: Pixel Symphony’s A(DAI) interface, which regenerates to show a new snapshot of the commons.</figcaption>
 </figure>
 
 The protocol does not require a single interface. Artists and stewards should be able to build other views from the same record while its accounts, sources and responsibilities stay readable. A new interface on the shared record works today. Separate commons that exchange records with one another are still ahead.
@@ -265,14 +283,14 @@ The founding team is convening a first group of stewards to work through these q
 | No enclosure | No steward, including A(DAI), can privatise the shared map. |
 | Provisional governance | Review, dispute handling and contributor rights are written with the field, not declared once by the founding team. |
 
-<figure id="figure-6" class="flow">
+<figure id="figure-8" class="flow">
 <ol>
 <li><strong>Many sources of memory</strong><span>artists · curators · galleries · museums · platforms · researchers · estates · scenes</span></li>
 <li><strong>Attributed contributions</strong><span>relations · sources · corrections · replies · readings</span></li>
 <li><strong>Shared commons layer</strong><span>open export · forkable · no enclosure · provenance intact</span></li>
 <li><strong>Many legitimate views</strong><span>profiles · curatorial lenses · institutional records · research maps · future forks</span></li>
 </ol>
-<figcaption>Figure 6: From many sources of memory to many legitimate views.</figcaption>
+<figcaption>Figure 8: From many sources of memory to many legitimate views.</figcaption>
 </figure>
 
 A(DAI) begins with one public graph, and the long-term goal is not one master database. A commons with only one gatekeeper is not yet a commons.
